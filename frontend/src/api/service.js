@@ -5,7 +5,10 @@ const apiFetch = async (endpoint, options = {}) => {
   const timer = setTimeout(() => controller.abort(), 8000);
   try {
     const res = await fetch(`${API_BASE}/${endpoint}`, {
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        'ngrok-skip-browser-warning': 'true',
+      },
       signal: controller.signal,
       ...options,
     });

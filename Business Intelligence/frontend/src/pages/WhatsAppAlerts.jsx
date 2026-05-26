@@ -219,7 +219,7 @@ export default function WhatsAppAlerts({ user }) {
       )}
 
       {/* KPI cards */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 12, marginBottom: 20 }}>
+      <div className="rg-4" style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 12, marginBottom: 20 }}>
         {[
           ['🚨', 'CRITICAL', counts.CRITICAL, '#dc2626', '#fee2e2'],
           ['⚡', 'HIGH', counts.HIGH, '#ea580c', '#ffedd5'],

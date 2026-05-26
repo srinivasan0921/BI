@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/sales-intelligence/frontend/build/static/css/main.c09fc481.css",
-    "main.js": "/sales-intelligence/frontend/build/static/js/main.7b7b1436.js",
-    "index.html": "/sales-intelligence/frontend/build/index.html",
-    "main.c09fc481.css.map": "/sales-intelligence/frontend/build/static/css/main.c09fc481.css.map",
-    "main.7b7b1436.js.map": "/sales-intelligence/frontend/build/static/js/main.7b7b1436.js.map"
+    "main.css": "/static/css/main.c09fc481.css",
+    "main.js": "/static/js/main.ccaeb4ea.js",
+    "index.html": "/index.html",
+    "main.c09fc481.css.map": "/static/css/main.c09fc481.css.map",
+    "main.ccaeb4ea.js.map": "/static/js/main.ccaeb4ea.js.map"
   },
   "entrypoints": [
     "static/css/main.c09fc481.css",
-    "static/js/main.7b7b1436.js"
+    "static/js/main.ccaeb4ea.js"
   ]
 }

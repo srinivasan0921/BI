@@ -1,4 +1,4 @@
-# 💎 SalesIQ Pro — Advanced AI Sales Intelligence Platform
+# 💎 SalesIQ  — Advanced AI Sales Intelligence Platform
 ## React + PHP + MySQL + Python ML/AI
 
 ---
